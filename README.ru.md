@@ -7,6 +7,8 @@
 
 **🇬🇧 [English](README.md) · 🇷🇺 Русский**
 
+> 📬 **Другие райтапы:** [Roundcube 1.6.10 — CVE-2025-49113 → root](roundcube-cve-2025-49113/README.ru.md)
+
 > **TL;DR** — SQL-инъекция в JSON-API обошла WAF и дала вход в админ-панель.
 > Панель «слила» креды WebDAV в клиентском JavaScript. Через WebDAV удалось
 > загрузить `.php` и получить RCE от `www-data`. Первая часть флага лежала

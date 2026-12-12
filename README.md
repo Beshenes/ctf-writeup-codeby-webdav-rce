@@ -7,6 +7,8 @@
 
 **🇬🇧 English · 🇷🇺 [Русский](README.ru.md)**
 
+> 📬 **More writeups:** [Roundcube 1.6.10 — CVE-2025-49113 → root](roundcube-cve-2025-49113/README.md)
+
 > **TL;DR** — A SQL injection in a JSON API bypassed the WAF and gave access to
 > the admin panel. The panel leaked WebDAV credentials in client-side
 > JavaScript. Via WebDAV I uploaded a `.php` file and got RCE as `www-data`.
